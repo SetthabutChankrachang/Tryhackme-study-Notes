@@ -1,7 +1,4 @@
-# Tryhackme-study-Notes
-Personal TryHackMe study notes, room writeups, command cheatsheets, and offensive security lab takeaways.
-
-# 🛡️ TryHackMe & Cybersecurity Study Logs
+# 🛡️ TryHackMe & Cybersecurity Study Notes
 
 คลังบันทึกการเรียนรู้และสรุปแนวคิดด้าน Cybersecurity จากการฝึกปฏิบัติจริงบน [TryHackMe](https://tryhackme.com) โดยเน้นการสรุปทฤษฎี กระบวนการคิด (Methodology) และแนวทางการป้องกันด้วยภาษาของตัวเอง
 
