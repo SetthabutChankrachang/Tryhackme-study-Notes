@@ -17,7 +17,7 @@
 
 | วันที่ (Date) | หมวดหมู่ (Category) | หัวข้อ / ห้องเรียน (Room / Topic) | สรุปบันทึก (Notes) |
 | :--- | :--- | :--- | :--- |
-| 2026-12-28 | Fundamentals | Introductory Researching | [อ่านสรุป](./01-fundamentals/2026-12-28-introductory-researching.md) |
+| 2026-12-28 | Fundamentals | Defensive Security Intro | [อ่านสรุป](./01-fundamentals/2026-12-28-introductory-researching.md) |
 | 2026-12-29 | *กำลังอัปเดต...* | - | - |
 
 ---
